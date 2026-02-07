@@ -4,6 +4,7 @@ set -e
 sudo apt update
 
 sudo apt install -y \
+  hyprland hyprpaper xdg-desktop-portal-wlr waybar \
   kitty zsh dolphin wofi \
   grim slurp wl-clipboard \
   build-essential git \

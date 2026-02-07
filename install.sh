@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # setup basic utilities, bin, etc
-bash ./setup.sh
+# bash ./setup.sh
 
 CURRENT_DIR=$(pwd)
 
@@ -16,6 +16,11 @@ ln -s "$CURRENT_DIR"/nvim ~/.config/nvim
 mv ~/.config/kitty ~/.config/kitty.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/kitty ~/.config/kitty
 
+# waybar config
+mv ~/.config/waybar ~/.config/waybar.bak 2>/dev/null
+ln -s "$CURRENT_DIR"/waybar ~/.config/waybar
+
 # hyprland config
 mv ~/.config/hypr ~/.config/hypr.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/hypr ~/.config/hypr
+

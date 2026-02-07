@@ -1,0 +1,78 @@
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    color: white;
+}
+
+
+
+#clock, 
+#battery,
+#network,
+#network.eth,
+#temperature,
+#cpu,
+#memory,
+#workspaces {
+    border-radius: 10px;
+    padding: 5px;
+    border: 5px black solid;
+}
+
+#clock {
+    background-color: green;
+}
+
+#battery {
+    background-color: green;
+    color: #000000;
+}
+
+#battery.charging, #battery.plugged {
+    color: #ffffff;
+    background-color: #26A65B;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: #000000;
+    }
+}
+
+/* Using steps() instead of linear as a timing function to limit cpu usage */
+#battery.critical:not(.charging) {
+    background-color: #f53c3c;
+    color: #ffffff;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+label:focus {
+    background-color: #000000;
+}
+
+#cpu {
+    background-color: green;
+    color: #000000;
+}
+
+#memory {
+    background-color: green;
+}
+
+#network {
+    background-color: green;
+}
+
+#temperature {
+    background-color: green;
+}
+
+#temperature.critical {
+    background-color: green;
+}
