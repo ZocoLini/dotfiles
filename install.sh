@@ -14,6 +14,9 @@ ln -sf "$CURRENT_DIR"/starship/starship.toml ~/.config/starship.toml
 
 # main zsh configuration file
 ln -sf "$CURRENT_DIR"/zsh/.zshrc ~/.zshrc
+ln -sf "$CURRENT_DIR"/zsh/.zlogin ~/.zlogin
+ln -sf "$CURRENT_DIR"/zsh/.zprofile ~/.zprofile
+ln -sf "$CURRENT_DIR"/zsh/.zshenv ~/.zshenv
 
 # lazyvim config
 mv ~/.config/nvim ~/.config/nvim.bak 2>/dev/null
@@ -26,6 +29,10 @@ ln -s "$CURRENT_DIR"/kitty ~/.config/kitty
 # waybar config
 mv ~/.config/waybar ~/.config/waybar.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/waybar ~/.config/waybar
+
+# wofi configuration
+mv ~/.config/wofi ~/.config/wofi.bak 2>/dev/null
+ln -s "$CURRENT_DIR"/wofi ~/.config/wofi
 
 # hyprland config
 mv ~/.config/hypr ~/.config/hypr.bak 2>/dev/null

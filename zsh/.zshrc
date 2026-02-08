@@ -1,4 +1,3 @@
-
 # The following lines were added by compinstall
 zstyle :compinstall filename '/home/borja/.zshrc'
 
@@ -15,8 +14,3 @@ bindkey -v
 # Customize shell via starship (branch, curr path...)
 eval "$(starship init zsh)"
 
-# Adding compiled from source neovim to the path
-export PATH="$HOME/neovim/bin:$PATH"
-
-# Rust
-. "$HOME/.cargo/env"
