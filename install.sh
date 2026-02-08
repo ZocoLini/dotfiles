@@ -9,6 +9,9 @@ CURRENT_DIR=$(pwd)
 cp "$CURRENT_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
 fc-cache -fv
 
+# starship configuration file
+ln -sf "$CURRENT_DIR"/starship/starship.toml ~/.config/starship.toml
+
 # main zsh configuration file
 ln -sf "$CURRENT_DIR"/zsh/.zshrc ~/.zshrc
 

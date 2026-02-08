@@ -6,6 +6,7 @@ sudo apt update
 sudo apt install -y \
   hyprland hyprpaper xdg-desktop-portal-wlr waybar \
   kitty zsh dolphin wofi \
+  starship \
   grim slurp wl-clipboard \
   build-essential git \
   curl wget

@@ -1,0 +1,18 @@
+format = """
+[$git_branch$git_commit](purple bold) $directory$character
+"""
+
+add_newline = false
+
+[character]
+success_symbol = "[\\$](bold green)"
+error_symbol = "[\\$](bold red)"
+
+[git_branch]
+format = "[ $branch/]($style)"
+style = "bold purple"
+
+[git_commit]
+format = "[$hash$tag]($style)"
+only_detached = false
+style = "bold purple"
