@@ -1,9 +1,13 @@
 #!/bin/bash
 
 # setup basic utilities, bin, etc
-# bash ./setup.sh
+bash ./setup.sh
 
 CURRENT_DIR=$(pwd)
+
+# copy the fonts
+cp "$CURRENT_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
+fc-cache -fv
 
 # main zsh configuration file
 ln -sf "$CURRENT_DIR"/zsh/.zshrc ~/.zshrc
@@ -23,4 +27,3 @@ ln -s "$CURRENT_DIR"/waybar ~/.config/waybar
 # hyprland config
 mv ~/.config/hypr ~/.config/hypr.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/hypr ~/.config/hypr
-

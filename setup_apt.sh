@@ -11,14 +11,19 @@ sudo apt install -y \
   curl wget
 
 # Compile Neovim from source in $HOME
-TMP_DIR="$HOME/.tmp_neovim"
-git clone --depth 1 https://github.com/neovim/neovim.git "$TMP_DIR"
 
 (
+  if [ -d "$HOME/neovim" ]; then
+    exit 0
+  fi
+
+  TMP_DIR="/tmp/neovim"
+  git clone --depth 1 https://github.com/neovim/neovim.git "$TMP_DIR"
+
   cd "$TMP_DIR" || exit 1
   rm -rf build/ # clear CMake cache
   make CMAKE_EXTRA_FLAGS="-DCMAKE_INSTALL_PREFIX=$HOME/neovim"
   make install
-)
 
-rm -rf "$TMP_DIR"
+  rm -rf "$TMP_DIR"
+)
