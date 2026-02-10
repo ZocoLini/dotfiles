@@ -34,6 +34,10 @@ ln -s "$CURRENT_DIR"/waybar ~/.config/waybar
 mv ~/.config/wofi ~/.config/wofi.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/wofi ~/.config/wofi
 
+# btop configuration
+mv ~/.config/btop ~/.config/btop.bak 2>/dev/null
+ln -s "$CURRENT_DIR"/btop ~/.config/btop
+
 # hyprland config
 mv ~/.config/hypr ~/.config/hypr.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/hypr ~/.config/hypr
