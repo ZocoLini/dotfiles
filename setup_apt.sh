@@ -11,8 +11,14 @@ sudo apt install -y \
   build-essential git \
   curl wget
 
-# Compile Neovim from source in $HOME
+# Install Rust
+(
+  if ! command -v rustc >/dev/null 2>&1; then
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+  fi
+)
 
+# Compile Neovim from source in $HOME
 (
   if [ -d "$HOME/neovim" ]; then
     exit 0
