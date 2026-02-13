@@ -26,6 +26,10 @@ ln -s "$CURRENT_DIR"/nvim ~/.config/nvim
 mv ~/.config/kitty ~/.config/kitty.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/kitty ~/.config/kitty
 
+# dunst config
+mv ~/.config/dunst ~/.config/dunst.bak 2>/dev/null
+ln -s "$CURRENT_DIR"/dunst ~/.config/dunst
+
 # waybar config
 mv ~/.config/waybar ~/.config/waybar.bak 2>/dev/null
 ln -s "$CURRENT_DIR"/waybar ~/.config/waybar
