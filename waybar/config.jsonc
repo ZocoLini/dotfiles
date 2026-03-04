@@ -3,7 +3,7 @@
     "layer": "top", // Waybar at top layer
     "position": "top", // Waybar position (top|bottom|left|right)
     "height": 20, // Waybar height (to be removed for auto height)
-    "output": ["HDMI-A-2"],
+   // "output": ["HDMI-A-2"],
     "margin-left": 10,
     "margin-right": 10,
     "margin-bottom": 5,
@@ -83,7 +83,7 @@
         "tooltip": false
     },
     "network": {
-        "interface": "wlp2*",
+        "interface": "wlp*",
         "family": "ipv4",
         "max-length": 20,
         "format-wifi": "{essid}: {ipaddr}/{cidr} ",
