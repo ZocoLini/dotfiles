@@ -14,3 +14,5 @@ bindkey -v
 # Customize shell via starship (branch, curr path...)
 eval "$(starship init zsh)"
 
+# aliases
+source ~/.zalias

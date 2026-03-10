@@ -8,8 +8,13 @@ sudo pacman -S --noconfirm \
   kitty zsh dolphin wofi \
   btop starship dunst \
   grim slurp wl-clipboard \
-  base-devel git \
-  curl wget
+  base-devel cmake git \
+  curl wget less \
+  firefox \
+  lightdm lightdm-gtk-greeter \
+  pipewire-pulse alsa-utils
+
+sudo systemctl enable lightdm.service
 
 # Install Rust
 (

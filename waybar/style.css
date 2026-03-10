@@ -1,6 +1,5 @@
 * {
-    /* `otf-font-awesome` is required to be installed for icons */
-    font-family: "JetBrainsMono", "Font Awesome 7 Free", sans-serif;
+    font-family: "JetBrainsMono", "Font Awesome 7", sans-serif;
     font-size: 13px;
 }
 

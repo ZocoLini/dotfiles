@@ -1,0 +1,9 @@
+# Software shortcats
+alias n='nvim'
+
+# System utilities
+alias mixer='alsamixer'
+
+# Git special aliases
+alias g='git'
+
