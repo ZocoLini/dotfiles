@@ -5,4 +5,6 @@ export PATH=$HOME/.local/bin:$PATH
 export PATH="$HOME/neovim/bin:$PATH"
 
 # Rust
-. "$HOME/.cargo/env"
+if [ -f "$HOME/.cargo/env" ]; then
+  . "$HOME/.cargo/env"
+fi
