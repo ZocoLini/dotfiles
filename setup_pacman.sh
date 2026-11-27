@@ -44,6 +44,10 @@ sudo pacman -S --needed --noconfirm \
 sudo sed -i 's/^#\(en_US.UTF-8 UTF-8\)/\1/' /etc/locale.gen
 sudo locale-gen
 
+# Time zone and clock sync (systemd-timesyncd)
+sudo timedatectl set-timezone America/Los_Angeles
+sudo timedatectl set-ntp true
+
 sudo systemctl enable lightdm.service
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now bluetooth.service
