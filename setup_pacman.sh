@@ -8,9 +8,10 @@ sudo pacman -Syu --noconfirm
 
 sudo pacman -S --noconfirm \
   hyprland hyprpaper xdg-desktop-portal-wlr waybar \
-  kitty zsh dolphin wofi \
+  kitty zsh dolphin hyprlauncher \
   btop starship dunst \
   grim slurp wl-clipboard \
+  wireplumber playerctl brightnessctl \
   base-devel cmake git \
   curl wget less \
   firefox \

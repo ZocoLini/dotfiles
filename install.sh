@@ -49,9 +49,6 @@ link "$REPO_DIR"/dunst ~/.config/dunst
 # waybar config
 link "$REPO_DIR"/waybar ~/.config/waybar
 
-# wofi configuration
-link "$REPO_DIR"/wofi ~/.config/wofi
-
 # btop configuration
 link "$REPO_DIR"/btop ~/.config/btop
 
