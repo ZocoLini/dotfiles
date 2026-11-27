@@ -3,3 +3,5 @@
 	name = Borja Castellano
 [credential]
 	helper = store
+[init]
+	defaultBranch = master

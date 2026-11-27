@@ -6,7 +6,8 @@
   extra checks that were not asked for.
 - Never add `Co-Authored-By`, "Generated with Claude Code" or any other
   attribution in commits, PRs, comments or files.
-- Do not commit or push unless I ask.
+- Never commit or push without my explicit permission, every time. Approval
+  for one commit does not cover the next one.
 - Do not run `sudo` commands or install system packages without asking; give
   me the command and I will run it.
 
