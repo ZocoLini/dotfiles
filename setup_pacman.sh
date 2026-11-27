@@ -1,6 +1,9 @@
 #!/bin/bash
 set -e
 
+# Root of the dotfiles repo (where this script lives), so it works from any cwd
+REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
+
 sudo pacman -Syu --noconfirm
 
 sudo pacman -S --noconfirm \

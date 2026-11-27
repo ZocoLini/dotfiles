@@ -1,9 +1,10 @@
 #!/bin/bash
 
-# setup basic utilities, bin, etc
-bash ./setup.sh
+# Root of the dotfiles repo (where this script lives), so it works from any cwd
+REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
-CURRENT_DIR=$(pwd)
+# setup basic utilities, bin, etc
+bash "$REPO_DIR"/setup.sh || exit 1
 
 # Symlink $1 to $2. If $2 is a real file/dir (not a symlink), back it up first.
 link() {
@@ -23,36 +24,36 @@ git config --global user.name "Borja Castellano"
 # copy the fonts
 mkdir -p ~/.local/share/fonts
 
-cp "$CURRENT_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
+cp "$REPO_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
 fc-cache -fv
 
 # starship configuration file
-link "$CURRENT_DIR"/starship/starship.toml ~/.config/starship.toml
+link "$REPO_DIR"/starship/starship.toml ~/.config/starship.toml
 
 # main zsh configuration file
-link "$CURRENT_DIR"/zsh/.zshrc ~/.zshrc
-link "$CURRENT_DIR"/zsh/.zalias ~/.zalias
-link "$CURRENT_DIR"/zsh/.zlogin ~/.zlogin
-link "$CURRENT_DIR"/zsh/.zprofile ~/.zprofile
-link "$CURRENT_DIR"/zsh/.zshenv ~/.zshenv
+link "$REPO_DIR"/zsh/.zshrc ~/.zshrc
+link "$REPO_DIR"/zsh/.zalias ~/.zalias
+link "$REPO_DIR"/zsh/.zlogin ~/.zlogin
+link "$REPO_DIR"/zsh/.zprofile ~/.zprofile
+link "$REPO_DIR"/zsh/.zshenv ~/.zshenv
 
 # lazyvim config
-link "$CURRENT_DIR"/nvim ~/.config/nvim
+link "$REPO_DIR"/nvim ~/.config/nvim
 
 # kitty config
-link "$CURRENT_DIR"/kitty ~/.config/kitty
+link "$REPO_DIR"/kitty ~/.config/kitty
 
 # dunst config
-link "$CURRENT_DIR"/dunst ~/.config/dunst
+link "$REPO_DIR"/dunst ~/.config/dunst
 
 # waybar config
-link "$CURRENT_DIR"/waybar ~/.config/waybar
+link "$REPO_DIR"/waybar ~/.config/waybar
 
 # wofi configuration
-link "$CURRENT_DIR"/wofi ~/.config/wofi
+link "$REPO_DIR"/wofi ~/.config/wofi
 
 # btop configuration
-link "$CURRENT_DIR"/btop ~/.config/btop
+link "$REPO_DIR"/btop ~/.config/btop
 
 # hyprland config
-link "$CURRENT_DIR"/hypr ~/.config/hypr
+link "$REPO_DIR"/hypr ~/.config/hypr
