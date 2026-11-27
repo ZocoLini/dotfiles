@@ -6,7 +6,7 @@ REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 sudo pacman -Syu --noconfirm
 
-sudo pacman -S --noconfirm \
+sudo pacman -S --needed --noconfirm \
   hyprland hyprpaper xdg-desktop-portal-wlr waybar \
   kitty zsh dolphin hyprlauncher \
   btop starship dunst \
@@ -21,7 +21,7 @@ sudo pacman -S --noconfirm \
 sudo systemctl enable lightdm.service
 
 # Install Docker
-sudo pacman -S --noconfirm \
+sudo pacman -S --needed --noconfirm \
   docker docker-buildx docker-compose
 
 sudo systemctl enable docker.service

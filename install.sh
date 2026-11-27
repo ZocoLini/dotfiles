@@ -3,8 +3,8 @@
 # Root of the dotfiles repo (where this script lives), so it works from any cwd
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
-# setup basic utilities, bin, etc
-bash "$REPO_DIR"/setup.sh || exit 1
+# setup basic utilities, bin, etc (skip with -c to only relink configs)
+[ "$1" = "-c" ] || bash "$REPO_DIR"/setup.sh || exit 1
 
 # Symlink $1 to $2. If $2 is a real file/dir (not a symlink), back it up first.
 link() {
@@ -12,6 +12,7 @@ link() {
   mkdir -p "$(dirname "$dst")"
   if [ -e "$dst" ] && [ ! -L "$dst" ]; then
     echo "Backing up $dst -> $dst.bak"
+    rm -rf "$dst.bak"
     mv "$dst" "$dst.bak"
   fi
   ln -sfn "$src" "$dst"
@@ -23,7 +24,6 @@ git config --global user.name "Borja Castellano"
 
 # copy the fonts
 mkdir -p ~/.local/share/fonts
-
 cp "$REPO_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
 fc-cache -fv
 
@@ -54,3 +54,13 @@ link "$REPO_DIR"/btop ~/.config/btop
 
 # hyprland config
 link "$REPO_DIR"/hypr ~/.config/hypr
+
+# reload the running session so config changes apply
+if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
+  hyprctl reload
+  pkill -x waybar; setsid -f waybar >/dev/null 2>&1
+  pkill -x hyprpaper; setsid -f hyprpaper >/dev/null 2>&1
+  pkill -x hyprlauncher; setsid -f hyprlauncher -d >/dev/null 2>&1
+  dunstctl reload
+  pkill -USR1 -x kitty
+fi
