@@ -22,7 +22,7 @@ hl.monitor({
 local terminal    = "kitty"
 local fileManager = "dolphin"
 local menu        = "hyprlauncher -t"
-local monitor     = "btop"
+local monitor     = terminal .. " -e btop"
 
 
 -------------------
