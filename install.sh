@@ -77,5 +77,7 @@ if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   pkill -x hyprlauncher; setsid -f hyprlauncher -d >/dev/null 2>&1
   dunstctl reload
   systemctl --user restart hyprpolkitagent
+  # picks up newly installed portal backends (dark mode setting)
+  systemctl --user restart xdg-desktop-portal
   pkill -USR1 -x kitty
 fi
