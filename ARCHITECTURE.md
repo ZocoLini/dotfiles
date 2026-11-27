@@ -35,7 +35,7 @@ setup_pacman.sh   packages, services and system tools
     (rustup, Claude Code), always guarded with `command -v` so they stay
     idempotent.
 
-### 3. Colors: everything blue
+### 3. Colors: everything blue, dark by default
 
 The theme is night blue, taken from the wallpapers in `hypr/wallpapers/`
 (frieren, gojo, slime, ranma, your-name). Roles follow the
@@ -75,3 +75,9 @@ How to use it:
 - Text on an accent background (sapphire, ice) is crust.
 - No greens, reds or neutral greys as main colors. Urgent alerts use ice and a
   raised surface instead of red.
+- Apps are dark by default: GTK through `gsettings` (`prefer-dark`,
+  `Adwaita-dark`, blue accent, read via `xdg-desktop-portal-gtk`, see the
+  [Arch Wiki](https://wiki.archlinux.org/title/Dark_mode_switching)), Qt
+  apps through `qt6ct` (`qt6ct/colors/nightblue.conf`) and KDE apps (Dolphin)
+  through `kde/kdeglobals`. Dolphin needs both: qt6ct for the window chrome and
+  kdeglobals for the views.

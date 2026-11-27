@@ -52,6 +52,17 @@ link "$REPO_DIR"/btop ~/.config/btop
 # hyprland config
 link "$REPO_DIR"/hypr ~/.config/hypr
 
+# Qt apps: qt6ct sets the palette for the whole window (borders, toolbars)
+link "$REPO_DIR"/qt6ct ~/.config/qt6ct
+
+# KDE apps: without kdeglobals KF6 falls back to BreezeLight, both are needed
+link "$REPO_DIR"/kde/kdeglobals ~/.config/kdeglobals
+
+# dark theme for GTK apps (read through xdg-desktop-portal-gtk)
+gsettings set org.gnome.desktop.interface color-scheme prefer-dark
+gsettings set org.gnome.desktop.interface gtk-theme Adwaita-dark
+gsettings set org.gnome.desktop.interface accent-color blue
+
 # claude code settings (only these files, ~/.claude also holds sessions/credentials)
 link "$REPO_DIR"/claude/settings.json ~/.claude/settings.json
 link "$REPO_DIR"/claude/CLAUDE.md ~/.claude/CLAUDE.md

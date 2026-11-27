@@ -44,6 +44,7 @@ end)
 -- See https://wiki.hypr.land/configuring/core/environment-variables/
 hl.env("XCURSOR_SIZE", "20")
 hl.env("HYPRCURSOR_SIZE", "20")
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct") -- Qt palette, see qt6ct/
 -- hl.env("LIBVA_DRIVER_NAME", "nvidia")
 -- hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 

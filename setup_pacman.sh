@@ -34,7 +34,8 @@ sudo pacman -S --needed --noconfirm \
   curl wget less \
   firefox \
   lightdm lightdm-gtk-greeter \
-  pipewire-pulse alsa-utils
+  pipewire-pulse alsa-utils \
+  xdg-desktop-portal-gtk gnome-themes-extra qt6ct
 
 sudo systemctl enable lightdm.service
 sudo systemctl enable --now NetworkManager.service
