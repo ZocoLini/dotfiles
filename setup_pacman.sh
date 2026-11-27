@@ -40,6 +40,10 @@ sudo pacman -S --needed --noconfirm \
   xdg-desktop-portal-gtk gnome-themes-extra qt6ct \
   docker docker-buildx docker-compose
 
+# Generate the en_US.UTF-8 locale used by LANG (waybar clock needs it)
+sudo sed -i 's/^#\(en_US.UTF-8 UTF-8\)/\1/' /etc/locale.gen
+sudo locale-gen
+
 sudo systemctl enable lightdm.service
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now bluetooth.service
