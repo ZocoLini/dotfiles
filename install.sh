@@ -21,9 +21,7 @@ git config --global user.email "borjacastellano1@gmail.com"
 git config --global user.name "Borja Castellano"
 
 # copy the fonts
-if [ ! -d ~/.local/share/fonts/ ]; then
-  mkdir ~/.local/share/fonts/
-fi
+mkdir -p ~/.local/share/fonts
 
 cp "$CURRENT_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
 fc-cache -fv
