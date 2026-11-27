@@ -52,6 +52,13 @@ link "$REPO_DIR"/btop ~/.config/btop
 # hyprland config
 link "$REPO_DIR"/hypr ~/.config/hypr
 
+# claude code settings (only these files, ~/.claude also holds sessions/credentials)
+link "$REPO_DIR"/claude/settings.json ~/.claude/settings.json
+link "$REPO_DIR"/claude/CLAUDE.md ~/.claude/CLAUDE.md
+
+# cargo config
+link "$REPO_DIR"/cargo/config.toml ~/.cargo/config.toml
+
 # reload the running session so config changes apply
 if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   hyprctl reload

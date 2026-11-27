@@ -1,0 +1,9 @@
+{
+  "theme": "auto",
+  "skipDangerousModePermissionPrompt": true,
+  "includeCoAuthoredBy": false,
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  }
+}

@@ -54,3 +54,10 @@ sudo usermod -aG docker $USER
     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
   fi
 )
+
+# Install Claude Code (native installer, lands in ~/.local/bin)
+(
+  if ! command -v claude >/dev/null 2>&1; then
+    curl -fsSL https://claude.ai/install.sh | bash
+  fi
+)
