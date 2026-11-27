@@ -3,8 +3,8 @@
 # Root of the dotfiles repo (where this script lives), so it works from any cwd
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
-# setup basic utilities, bin, etc (skip with -c to only relink configs)
-[ "$1" = "-c" ] || bash "$REPO_DIR"/setup.sh || exit 1
+# setup basic utilities, bin, etc (skip with -r to only relink configs and reload)
+[ "$1" = "-r" ] || bash "$REPO_DIR"/setup.sh || exit 1
 
 # Symlink $1 to $2. If $2 is a real file/dir (not a symlink), back it up first.
 link() {
