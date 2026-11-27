@@ -31,6 +31,7 @@ sudo pacman -S --needed --noconfirm \
   networkmanager nm-connection-editor \
   bluez bluez-utils blueman pavucontrol \
   base-devel cmake git \
+  python python-pip pre-commit \
   curl wget less \
   firefox \
   lightdm lightdm-gtk-greeter \
