@@ -33,7 +33,7 @@ sudo pacman -S --needed --noconfirm \
   bluez bluez-utils blueman pavucontrol \
   base-devel cmake git \
   python python-pip pre-commit \
-  curl wget less \
+  curl wget less openssh perf cups \
   firefox \
   lightdm lightdm-gtk-greeter \
   pipewire-pulse alsa-utils \
@@ -47,6 +47,7 @@ sudo locale-gen
 sudo systemctl enable lightdm.service
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now bluetooth.service
+sudo systemctl enable --now cups.service
 
 # Docker
 sudo systemctl enable docker.service
