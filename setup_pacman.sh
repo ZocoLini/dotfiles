@@ -35,16 +35,14 @@ sudo pacman -S --needed --noconfirm \
   firefox \
   lightdm lightdm-gtk-greeter \
   pipewire-pulse alsa-utils \
-  xdg-desktop-portal-gtk gnome-themes-extra qt6ct
+  xdg-desktop-portal-gtk gnome-themes-extra qt6ct \
+  docker docker-buildx docker-compose
 
 sudo systemctl enable lightdm.service
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now bluetooth.service
 
-# Install Docker
-sudo pacman -S --needed --noconfirm \
-  docker docker-buildx docker-compose
-
+# Docker
 sudo systemctl enable docker.service
 sudo systemctl start docker.service
 sudo usermod -aG docker $USER
