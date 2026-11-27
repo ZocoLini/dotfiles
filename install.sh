@@ -18,9 +18,8 @@ link() {
   ln -sfn "$src" "$dst"
 }
 
-# Git config
-git config --global user.email "borjacastellano1@gmail.com"
-git config --global user.name "Borja Castellano"
+# git config
+link "$REPO_DIR"/git/.gitconfig ~/.gitconfig
 
 # copy the fonts
 mkdir -p ~/.local/share/fonts
