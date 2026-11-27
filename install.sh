@@ -76,5 +76,6 @@ if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   pkill -x hyprpaper; setsid -f hyprpaper >/dev/null 2>&1
   pkill -x hyprlauncher; setsid -f hyprlauncher -d >/dev/null 2>&1
   dunstctl reload
+  systemctl --user restart hyprpolkitagent
   pkill -USR1 -x kitty
 fi

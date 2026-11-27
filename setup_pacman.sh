@@ -29,6 +29,7 @@ sudo pacman -S --needed --noconfirm \
   grim slurp wl-clipboard \
   wireplumber playerctl brightnessctl \
   networkmanager nm-connection-editor \
+  udisks2 hyprpolkitagent \
   bluez bluez-utils blueman pavucontrol \
   base-devel cmake git \
   python python-pip pre-commit \
