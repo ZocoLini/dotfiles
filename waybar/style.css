@@ -1,56 +1,82 @@
 /* Palette in ARCHITECTURE.md */
+@define-color crust    #06090f;
 @define-color base     #0d1626;
 @define-color surface0 #132239;
+@define-color overlay0 #3b5779;
 @define-color text     #d9f4fb;
 @define-color sapphire #6d9fd2;
-@define-color crust    #06090f;
+@define-color ice      #a6d6f5;
+
+/*
+ * Rounded islands floating over a transparent bar, inspired by
+ * owlphin (github.com/lepz0r/owlphin, MIT). Thin island border and dimmed
+ * inactive workspaces taken from HANCORE-linux/waybar-themes (MIT).
+ */
 
 * {
     font-family: "JetBrainsMono", "Font Awesome 7", sans-serif;
     font-size: 13px;
+    border: none;
+    min-height: 0;
 }
 
 window#waybar {
     background-color: transparent;
 }
 
+#left,
 #clock,
-#battery,
-#network,
-#network.eth,
-#temperature,
-#cpu,
-#memory,
-#custom-hardware,
-#custom-power,
-#window {
-    border-radius: 15px;
+#right {
     background-color: alpha(@base, 0.85);
-    padding: 0px 5px;
-    border: 5px rgba(0, 0, 0, 0) solid;
+    border: 1px solid alpha(@overlay0, 0.6);
+    border-radius: 16px;
+    box-shadow: 2px 2px 4px 0px rgba(0, 0, 0, 0.58);
+    margin: 0px 0px 6px 0px;
+    padding: 0px 6px;
     color: @text;
 }
 
-#workspaces button:hover {
-  border: 0px;
-  background-color: @surface0;
+#clock {
+    padding: 0px 14px;
+}
+
+#window,
+#network,
+#cpu,
+#memory {
+    padding: 0px 8px;
+    color: @text;
 }
 
 #workspaces button {
-  margin: 0px 5px;
-  border-radius: 15px;
-  padding: 0px 5px;
-  color: @text;
-  background-color: alpha(@base, 0.85);
-  transition: padding 0.2s ease, background-color 0.2s ease
+    margin: 3px 2px;
+    padding: 0px 8px;
+    border-radius: 12px;
+    color: @text;
+    background-color: transparent;
+    opacity: 0.45;
+    transition: all 0.2s ease;
+}
+
+#workspaces button.empty {
+    opacity: 0.2;
+}
+
+#workspaces button:hover {
+    opacity: 1;
+    background: @surface0;
+    box-shadow: none;
 }
 
 #workspaces button.active {
-  padding: 0px 20px;
-  color: @crust;
-  background-color: @sapphire;
+    opacity: 1;
+    padding: 0px 18px;
+    color: @crust;
+    background-color: @sapphire;
 }
 
-#custom-power {
-  padding: 0px 10px;
+#workspaces button.urgent {
+    opacity: 1;
+    color: @crust;
+    background-color: @ice;
 }

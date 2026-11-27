@@ -2,7 +2,7 @@
 {
     "layer": "top", // Waybar at top layer
     "position": "top", // Waybar position (top|bottom|left|right)
-    "height": 20, // Waybar height (to be removed for auto height)
+    "height": 32, // Waybar height (to be removed for auto height)
     "output": ["DP-1"],
     "margin-left": 10,
     "margin-right": 10,
@@ -12,19 +12,24 @@
     "spacing": 5, // Gaps between modules (5px)
     "reload_style_on_change": true,
     // Choose the order of the modules
+    // Islands layout inspired by owlphin (github.com/lepz0r/owlphin, MIT)
     "modules-left": [
-        "hyprland/window"
+        "group/left"
     ],
     "modules-center": [
-        "hyprland/workspaces"
+        "clock"
     ],
     "modules-right": [
-        "network",
-        "network#eth",
-        "cpu",
-        "memory",
-        "clock",
+        "group/right"
     ],
+    "group/left": {
+        "orientation": "horizontal",
+        "modules": ["hyprland/workspaces", "hyprland/window"]
+    },
+    "group/right": {
+        "orientation": "horizontal",
+        "modules": ["network", "network#eth", "cpu", "memory"]
+    },
     // Modules configuration
     "hyprland/workspaces": {
         "disable-scroll": true,
