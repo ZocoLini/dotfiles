@@ -225,6 +225,8 @@ hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle
 
 hl.bind("Print", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
 
+hl.bind(mainMod .. " + I", hl.dsp.exec_cmd("$HOME/.config/hypr/settings.sh"))
+
 hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("$HOME/.config/waybar/launch.sh"))
 
 -- Move focus with mainMod + arrow keys
@@ -305,4 +307,13 @@ hl.window_rule({
     },
 
     no_focus = true,
+})
+
+hl.window_rule({
+    -- Settings apps opened from settings.sh float like the launcher
+    name  = "float-settings",
+    match = { class = "(nm-connection-editor|blueman-manager|org.pulseaudio.pavucontrol)" },
+
+    float  = true,
+    center = true,
 })

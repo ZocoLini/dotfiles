@@ -11,7 +11,8 @@ case "$(uname -r)" in
   *) echo "ERROR: non-standard kernel $(uname -r) not supported"; exit 1 ;;
 esac
 
-sudo pacman -Syu --noconfirm
+# -r: skip the full upgrade, only install what is missing
+[ "$1" = "-r" ] || sudo pacman -Syu --noconfirm
 
 # Vulkan driver for each GPU vendor present (needed by zed, otherwise
 # --noconfirm picks nvidia-utils by default)
@@ -27,6 +28,8 @@ sudo pacman -S --needed --noconfirm \
   btop starship dunst \
   grim slurp wl-clipboard \
   wireplumber playerctl brightnessctl \
+  networkmanager nm-connection-editor \
+  bluez bluez-utils blueman pavucontrol \
   base-devel cmake git \
   curl wget less \
   firefox \
@@ -34,6 +37,8 @@ sudo pacman -S --needed --noconfirm \
   pipewire-pulse alsa-utils
 
 sudo systemctl enable lightdm.service
+sudo systemctl enable --now NetworkManager.service
+sudo systemctl enable --now bluetooth.service
 
 # Install Docker
 sudo pacman -S --needed --noconfirm \
