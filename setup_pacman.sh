@@ -16,6 +16,14 @@ sudo pacman -S --noconfirm \
 
 sudo systemctl enable lightdm.service
 
+# Install Docker
+sudo pacman -S --noconfirm \
+  docker docker-buildx docker-compose
+
+sudo systemctl enable docker.service
+sudo systemctl start docker.service
+sudo usermod -aG docker $USER
+
 # Install Rust
 (
   if ! command -v rustc >/dev/null 2>&1; then
