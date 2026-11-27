@@ -38,18 +38,40 @@ setup_pacman.sh   packages, services and system tools
 ### 3. Colors: everything blue
 
 The theme is night blue, taken from the wallpapers in `hypr/wallpapers/`
-(frieren, gojo, slime, ranma, your-name). Every new config uses this palette:
+(frieren, gojo, slime, ranma, your-name). Roles follow the
+[Catppuccin style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md)
+and contrast follows the
+[Material dark theme](https://m2.material.io/design/color/dark-theme) guidance
+(text on base is 15.8:1, every body text color is at least 4.5:1, WCAG AA).
 
-| Role                   | Color     |
-|------------------------|-----------|
-| Background             | `#0a0e16` |
-| Surface / panels       | `#122037` |
-| Inactive border        | `#0a2d56` |
-| Primary blue           | `#21568e` |
-| Accent                 | `#4679b0` |
-| Light accent / active  | `#6d9fd2` |
-| Highlight              | `#a6d6f5` |
-| Text                   | `#d9f4fb` |
+| Role       | Color     | Use                                                     |
+|------------|-----------|---------------------------------------------------------|
+| crust      | `#06090f` | darkest panes, text on accent backgrounds               |
+| mantle     | `#0a0e16` | secondary panes, tab bars                               |
+| base       | `#0d1626` | main background (terminal, bar modules, notifications)  |
+| surface0   | `#132239` | raised surfaces, hover, alternate rows                  |
+| surface1   | `#1b2f4c` | meters, ANSI black                                      |
+| surface2   | `#25405f` | selection background, inactive window border            |
+| overlay0   | `#3b5779` | borders, dividers, frames (never text)                  |
+| overlay1   | `#5a789c` | subtle/inactive text only (4.0:1, not for body text)    |
+| subtext0   | `#a3bad5` | labels, low priority text                               |
+| subtext1   | `#c0d4ea` | secondary text                                          |
+| text       | `#d9f4fb` | body text                                               |
+| blue       | `#4679b0` | primary accent, active frames, graph start              |
+| sapphire   | `#6d9fd2` | active element background (with crust text)             |
+| sky        | `#8dbde7` | links, highlighted text                                 |
+| ice        | `#a6d6f5` | focus, active border, cursor, urgent                    |
 
-No greens, reds or neutral greys as main colors. For errors or urgent alerts,
-use the brightest blue (`#a6d6f5`) or bold text rather than red.
+Semantic colors, only for terminal ANSI colors and states that need them:
+red `#e8839b`, green `#8fd8b5`, yellow `#ebd391`, lavender `#a299d8`,
+cyan `#5ddde9`.
+
+How to use it:
+
+- Backgrounds go from crust (darkest) to base; anything raised gets a lighter
+  surface, never a lighter grey.
+- Active / focused things use ice or sapphire, inactive things use surface2 or
+  overlay0.
+- Text on an accent background (sapphire, ice) is crust.
+- No greens, reds or neutral greys as main colors. Urgent alerts use ice and a
+  raised surface instead of red.

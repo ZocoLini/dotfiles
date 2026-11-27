@@ -1,3 +1,10 @@
+/* Palette in ARCHITECTURE.md */
+@define-color base     #0d1626;
+@define-color surface0 #132239;
+@define-color text     #d9f4fb;
+@define-color sapphire #6d9fd2;
+@define-color crust    #06090f;
+
 * {
     font-family: "JetBrainsMono", "Font Awesome 7", sans-serif;
     font-size: 13px;
@@ -7,7 +14,7 @@ window#waybar {
     background-color: transparent;
 }
 
-#clock, 
+#clock,
 #battery,
 #network,
 #network.eth,
@@ -18,27 +25,30 @@ window#waybar {
 #custom-power,
 #window {
     border-radius: 15px;
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: alpha(@base, 0.85);
     padding: 0px 5px;
     border: 5px rgba(0, 0, 0, 0) solid;
-    color: white;
+    color: @text;
 }
 
 #workspaces button:hover {
   border: 0px;
+  background-color: @surface0;
 }
 
 #workspaces button {
   margin: 0px 5px;
   border-radius: 15px;
   padding: 0px 5px;
-  background-color: rgba(0, 0, 0, 0.3);
+  color: @text;
+  background-color: alpha(@base, 0.85);
   transition: padding 0.2s ease, background-color 0.2s ease
 }
 
 #workspaces button.active {
   padding: 0px 20px;
-  background-color: rgba(0.5, 0.5, 0.5, 0.5)
+  color: @crust;
+  background-color: @sapphire;
 }
 
 #custom-power {
