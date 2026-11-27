@@ -32,7 +32,7 @@ setup_pacman.sh   packages, services and system tools
 - Exceptions, only when there is no other way:
   - Hardware-dependent drivers (GPU), installed based on what is detected.
   - Tools not in the official repos or installed with their official installer
-    (rustup, Claude Code), always guarded with `command -v` so they stay
+    (rustup, yay, Claude Code), always guarded with `command -v` so they stay
     idempotent.
 
 ### 3. Colors: everything blue, dark by default

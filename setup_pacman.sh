@@ -55,6 +55,16 @@ sudo usermod -aG docker $USER
   fi
 )
 
+# Install yay (AUR helper, not in the official repos)
+(
+  if ! command -v yay >/dev/null 2>&1; then
+    TMP_DIR="$(mktemp -d)"
+    git clone --depth 1 https://aur.archlinux.org/yay-bin.git "$TMP_DIR"
+    cd "$TMP_DIR" && makepkg -si --noconfirm
+    rm -rf "$TMP_DIR"
+  fi
+)
+
 # Install Claude Code (native installer, lands in ~/.local/bin)
 (
   if ! command -v claude >/dev/null 2>&1; then
