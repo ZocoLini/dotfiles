@@ -4,11 +4,26 @@ set -e
 # Root of the dotfiles repo (where this script lives), so it works from any cwd
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
+# Only the stock "linux" kernel is supported (uname -r ends in -archN-N),
+# e.g. nvidia-open ships no module for linux-lts / linux-zen
+case "$(uname -r)" in
+  *-arch*) ;;
+  *) echo "ERROR: non-standard kernel $(uname -r) not supported"; exit 1 ;;
+esac
+
 sudo pacman -Syu --noconfirm
+
+# Vulkan driver for each GPU vendor present (needed by zed, otherwise
+# --noconfirm picks nvidia-utils by default)
+sudo pacman -S --needed --noconfirm pciutils
+GPUS="$(lspci | grep -E 'VGA|3D|Display')"
+echo "$GPUS" | grep -qi amd && sudo pacman -S --needed --noconfirm vulkan-radeon
+echo "$GPUS" | grep -qi intel && sudo pacman -S --needed --noconfirm vulkan-intel
+echo "$GPUS" | grep -qi nvidia && sudo pacman -S --needed --noconfirm nvidia-open nvidia-utils
 
 sudo pacman -S --needed --noconfirm \
   hyprland hyprpaper xdg-desktop-portal-wlr waybar \
-  kitty zsh dolphin hyprlauncher \
+  kitty zsh dolphin hyprlauncher zed \
   btop starship dunst \
   grim slurp wl-clipboard \
   wireplumber playerctl brightnessctl \
@@ -33,21 +48,4 @@ sudo usermod -aG docker $USER
   if ! command -v rustc >/dev/null 2>&1; then
     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
   fi
-)
-
-# Compile Neovim from source in $HOME
-(
-  if [ -d "$HOME/neovim" ]; then
-    exit 0
-  fi
-
-  TMP_DIR="/tmp/neovim"
-  git clone --depth 1 https://github.com/neovim/neovim.git "$TMP_DIR"
-
-  cd "$TMP_DIR" || exit 1
-  make distclean || true
-  make CMAKE_EXTRA_FLAGS="-DCMAKE_INSTALL_PREFIX=$HOME/neovim"
-  make install
-
-  rm -rf "$TMP_DIR"
 )

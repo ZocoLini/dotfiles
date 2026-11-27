@@ -1,5 +1,5 @@
 # Software shortcats
-alias n='nvim'
+alias zed='zeditor'
 
 # System utilities
 alias mixer='alsamixer'

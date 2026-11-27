@@ -37,9 +37,6 @@ link "$REPO_DIR"/zsh/.zlogin ~/.zlogin
 link "$REPO_DIR"/zsh/.zprofile ~/.zprofile
 link "$REPO_DIR"/zsh/.zshenv ~/.zshenv
 
-# lazyvim config
-link "$REPO_DIR"/nvim ~/.config/nvim
-
 # kitty config
 link "$REPO_DIR"/kitty ~/.config/kitty
 
