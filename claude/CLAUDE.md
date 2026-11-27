@@ -1,17 +1,18 @@
-# Preferencias generales
+# General preferences
 
-- Háblame en español.
-- Mantén las cosas simples: el diff mínimo que resuelva el problema, sin
-  refactors ni comprobaciones extra que no se hayan pedido.
-- Nunca añadas `Co-Authored-By`, "Generated with Claude Code" ni ninguna otra
-  atribución en commits, PRs, comentarios ni ficheros.
-- No hagas commit ni push sin que te lo pida.
-- No ejecutes comandos con `sudo` ni instales paquetes del sistema sin preguntar;
-  dime el comando y lo ejecuto yo.
+- Talk to me in Spanish, but everything written to repositories (code,
+  comments, docs, config, commit messages) is in English.
+- Keep things simple: the minimal diff that solves the problem, no refactors or
+  extra checks that were not asked for.
+- Never add `Co-Authored-By`, "Generated with Claude Code" or any other
+  attribution in commits, PRs, comments or files.
+- Do not commit or push unless I ask.
+- Do not run `sudo` commands or install system packages without asking; give
+  me the command and I will run it.
 
-# Entorno
+# Environment
 
-- Arch Linux con Hyprland (config en Lua), kitty, zsh y Zed como editor.
-- Mis dotfiles están en `~/.dotfiles`; `./install.sh -r` enlaza configs,
-  instala lo que falte y recarga el entorno.
-- Para configuración del sistema prefiero programas gráficos antes que TUIs.
+- Arch Linux with Hyprland (Lua config), kitty, zsh and Zed as editor.
+- My dotfiles live in `~/.dotfiles`; `./install.sh -r` links configs, installs
+  whatever is missing and reloads the session.
+- For system settings I prefer GUI apps over TUIs.
