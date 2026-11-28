@@ -28,9 +28,12 @@
     },
     "group/right": {
         "orientation": "horizontal",
-        "modules": ["network", "network#eth", "cpu", "memory"]
+        "modules": ["network", "network#eth", "cpu", "memory", "tray"]
     },
     // Modules configuration
+    "tray": {
+        "spacing": 8
+    },
     "hyprland/workspaces": {
         "disable-scroll": true,
         "all-outputs": true,

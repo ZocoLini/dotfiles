@@ -43,7 +43,8 @@ window#waybar {
 #window,
 #network,
 #cpu,
-#memory {
+#memory,
+#tray {
     padding: 0px 8px;
     color: @text;
 }
