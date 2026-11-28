@@ -28,7 +28,7 @@ sudo pacman -S --needed --noconfirm \
   btop starship dunst ttf-jetbrains-mono \
   grim slurp wl-clipboard \
   wireplumber playerctl brightnessctl \
-  networkmanager nm-connection-editor \
+  networkmanager nm-connection-editor wireless-regdb iw \
   udisks2 hyprpolkitagent \
   bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs \
   base-devel cmake git github-cli \
@@ -50,6 +50,10 @@ sudo locale-gen
 # Time zone and clock sync (systemd-timesyncd)
 sudo timedatectl set-timezone America/Los_Angeles
 sudo timedatectl set-ntp true
+
+# Wi-Fi regulatory domain: without it the card stays in the world domain and
+# cannot join 5 GHz networks on channels like 157 (stuck on 2.4 GHz, shared with Bluetooth)
+sudo sed -i 's/^#WIRELESS_REGDOM="US"/WIRELESS_REGDOM="US"/' /etc/conf.d/wireless-regdom
 
 sudo systemctl enable lightdm.service
 sudo systemctl enable --now NetworkManager.service
