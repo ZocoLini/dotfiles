@@ -25,7 +25,7 @@ echo "$GPUS" | grep -qi nvidia && sudo pacman -S --needed --noconfirm nvidia-ope
 sudo pacman -S --needed --noconfirm \
   hyprland hyprpaper hyprsunset xdg-desktop-portal-hyprland waybar \
   kitty zsh dolphin hyprlauncher zed \
-  btop starship dunst ttf-jetbrains-mono \
+  btop starship dunst sound-theme-freedesktop ttf-jetbrains-mono \
   grim slurp wl-clipboard \
   wireplumber playerctl brightnessctl \
   networkmanager nm-connection-editor wireless-regdb iw \
