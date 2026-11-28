@@ -34,7 +34,7 @@ sudo pacman -S --needed --noconfirm \
   base-devel cmake git \
   python python-pip pre-commit \
   curl wget less openssh perf cups rsync \
-  firefox discord noto-fonts-emoji \
+  firefox discord noto-fonts-emoji vlc vlc-plugins-all \
   lightdm lightdm-gtk-greeter \
   pipewire-pulse alsa-utils \
   xdg-desktop-portal-gtk adw-gtk-theme qt6ct \
