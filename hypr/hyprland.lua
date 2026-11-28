@@ -316,7 +316,7 @@ hl.window_rule({
 hl.window_rule({
     -- Settings apps opened from settings.sh float like the launcher
     name  = "float-settings",
-    match = { class = "(nm-connection-editor|blueman-manager|org.pulseaudio.pavucontrol|org.kde.filelight)" },
+    match = { class = "(nm-connection-editor|blueman-manager|org.pulseaudio.pavucontrol|org.kde.filelight|org.kde.partitionmanager)" },
 
     float  = true,
     center = true,

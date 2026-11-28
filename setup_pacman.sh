@@ -30,7 +30,7 @@ sudo pacman -S --needed --noconfirm \
   wireplumber playerctl brightnessctl \
   networkmanager nm-connection-editor \
   udisks2 hyprpolkitagent \
-  bluez bluez-utils blueman pavucontrol filelight \
+  bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs \
   base-devel cmake git \
   python python-pip pre-commit \
   curl wget less openssh perf cups \
