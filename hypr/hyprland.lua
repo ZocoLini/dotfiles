@@ -34,6 +34,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("waybar")
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("~/.config/hypr/wallpaper.sh")
+    hl.exec_cmd("hyprsunset")
     hl.exec_cmd("hyprlauncher -d")
     -- Password prompts for mounting disks (Dolphin) and other privileged actions
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
