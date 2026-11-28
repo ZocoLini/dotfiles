@@ -80,6 +80,7 @@ if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   hyprctl reload
   pkill -x waybar; setsid -f waybar >/dev/null 2>&1
   pkill -x hyprpaper; setsid -f hyprpaper >/dev/null 2>&1
+  pkill -f hypr/wallpaper.sh; setsid -f ~/.config/hypr/wallpaper.sh >/dev/null 2>&1
   pkill -x hyprlauncher; setsid -f hyprlauncher -d >/dev/null 2>&1
   dunstctl reload
   systemctl --user restart hyprpolkitagent
