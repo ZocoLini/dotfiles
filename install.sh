@@ -57,14 +57,20 @@ link "$REPO_DIR"/qt6ct ~/.config/qt6ct
 # KDE apps: without kdeglobals KF6 falls back to BreezeLight, both are needed
 link "$REPO_DIR"/kde/kdeglobals ~/.config/kdeglobals
 
-# dark theme for GTK apps (read through xdg-desktop-portal-gtk)
+# dark theme for GTK apps (read through xdg-desktop-portal-gtk), adw-gtk3 makes
+# GTK 3 apps look like libadwaita and both read the palette from gtk.css
 gsettings set org.gnome.desktop.interface color-scheme prefer-dark
-gsettings set org.gnome.desktop.interface gtk-theme Adwaita-dark
+gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-dark
+link "$REPO_DIR"/gtk/gtk.css ~/.config/gtk-3.0/gtk.css
+link "$REPO_DIR"/gtk/gtk.css ~/.config/gtk-4.0/gtk.css
 gsettings set org.gnome.desktop.interface accent-color blue
 
 # claude code settings (only these files, ~/.claude also holds sessions/credentials)
 link "$REPO_DIR"/claude/settings.json ~/.claude/settings.json
 link "$REPO_DIR"/claude/CLAUDE.md ~/.claude/CLAUDE.md
+
+# zed theme (only the theme, settings.json is edited from zed itself)
+link "$REPO_DIR"/zed/themes/nightblue.json ~/.config/zed/themes/nightblue.json
 
 # cargo config
 link "$REPO_DIR"/cargo/config.toml ~/.cargo/config.toml

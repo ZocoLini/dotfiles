@@ -78,8 +78,10 @@ How to use it:
 - No greens, reds or neutral greys as main colors. Urgent alerts use ice and a
   raised surface instead of red.
 - Apps are dark by default: GTK through `gsettings` (`prefer-dark`,
-  `Adwaita-dark`, blue accent, read via `xdg-desktop-portal-gtk`, see the
-  [Arch Wiki](https://wiki.archlinux.org/title/Dark_mode_switching)), Qt
-  apps through `qt6ct` (`qt6ct/colors/nightblue.conf`) and KDE apps (Dolphin)
-  through `kde/kdeglobals`. Dolphin needs both: qt6ct for the window chrome and
-  kdeglobals for the views.
+  `adw-gtk3-dark`, read via `xdg-desktop-portal-gtk`, see the
+  [Arch Wiki](https://wiki.archlinux.org/title/Dark_mode_switching)) with the
+  palette in `gtk/gtk.css` for GTK 3 and 4, Qt apps through `qt6ct`
+  (`qt6ct/colors/nightblue.conf`) and KDE apps (Dolphin) through
+  `kde/kdeglobals`. Dolphin needs both: qt6ct for the window chrome and
+  kdeglobals for the views. Zed uses `zed/themes/nightblue.json`, Catppuccin
+  Mocha with every color swapped for its role in this palette.
