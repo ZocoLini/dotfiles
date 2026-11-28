@@ -1,9 +1,58 @@
 {
-  "theme": "auto",
-  "skipDangerousModePermissionPrompt": true,
-  "includeCoAuthoredBy": false,
   "attribution": {
     "commit": "",
     "pr": ""
-  }
+  },
+  "includeCoAuthoredBy": false,
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "frontend-design@claude-plugins-official": true,
+    "context7@anthropic-plugin-directory": true,
+    "dart-flutter@dart-flutter": true,
+    "flutter-mcp-toolkit@flutter-mcp-toolkit": true,
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "dart-lsp@yash268925-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "dart-flutter": {
+      "source": {
+        "source": "github",
+        "repo": "flutter/agent-plugins"
+      }
+    },
+    "flutter-mcp-toolkit": {
+      "source": {
+        "source": "github",
+        "repo": "Arenukvern/mcp_flutter"
+      }
+    },
+    "yash268925-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "yash268925/claude-plugins"
+      }
+    }
+  },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": true,
+        "sendNames": true
+      }
+    }
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "auto"
 }
