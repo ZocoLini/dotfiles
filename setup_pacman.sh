@@ -33,7 +33,7 @@ sudo pacman -S --needed --noconfirm \
   bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs \
   base-devel cmake git \
   python python-pip pre-commit \
-  curl wget less openssh perf cups \
+  curl wget less openssh perf cups rsync \
   firefox \
   lightdm lightdm-gtk-greeter \
   pipewire-pulse alsa-utils \
