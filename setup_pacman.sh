@@ -40,6 +40,9 @@ sudo pacman -S --needed --noconfirm \
   xdg-desktop-portal-gtk adw-gtk-theme qt6ct \
   docker docker-buildx docker-compose
 
+# Firefox policy: force-install Dark Reader so every website is dark
+sudo install -Dm644 "$REPO_DIR"/firefox/policies.json /etc/firefox/policies/policies.json
+
 # Generate the en_US.UTF-8 locale used by LANG (waybar clock needs it)
 sudo sed -i 's/^#\(en_US.UTF-8 UTF-8\)/\1/' /etc/locale.gen
 sudo locale-gen
