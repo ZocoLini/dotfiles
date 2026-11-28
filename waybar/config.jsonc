@@ -28,9 +28,18 @@
     },
     "group/right": {
         "orientation": "horizontal",
-        "modules": ["network", "network#eth", "cpu", "memory", "tray"]
+        "modules": ["network", "network#eth", "cpu", "memory", "tray", "custom/notifications"]
     },
     // Modules configuration
+    // dunst: notifications in history, click toggles do not disturb, right click shows the last one, middle click clears them
+    "custom/notifications": {
+        "exec": "[ \"$(dunstctl is-paused)\" = true ] && echo '\uf1f6' || echo \"$(dunstctl count history) \uf0f3\"",
+        "interval": 1,
+        "on-click": "dunstctl set-paused toggle",
+        "on-click-right": "dunstctl history-pop",
+        "on-click-middle": "dunstctl close-all; dunstctl history-clear",
+        "tooltip": false
+    },
     "tray": {
         "spacing": 8
     },

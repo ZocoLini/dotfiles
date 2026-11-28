@@ -44,7 +44,8 @@ window#waybar {
 #network,
 #cpu,
 #memory,
-#tray {
+#tray,
+#custom-notifications {
     padding: 0px 8px;
     color: @text;
 }
