@@ -38,11 +38,19 @@
         "disable-scroll": true,
         "all-outputs": true,
         "warp-on-scroll": false,
-        "format": "",
-        "format-icons": {
-            "urgent": "",
-            "active": "",
-            "default": ""
+        // Font Awesome 7 icon for each window in the workspace
+        "format": "{windows}",
+        "window-rewrite-default": "\uf2d0",
+        "window-rewrite-separator": " ",
+        "window-rewrite": {
+            "class<firefox>": "\uf269",
+            "class<kitty>": "\uf120",
+            "class<dev.zed.Zed>": "\uf121",
+            "class<steam>": "\uf1b6",
+            "class<slack>": "\uf198",
+            "class<discord>": "\uf392",
+            "class<vlc>": "\uf04b",
+            "class<org.kde.dolphin>": "\uf07b"
         }
     },
     "clock": {

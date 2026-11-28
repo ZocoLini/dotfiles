@@ -54,13 +54,12 @@ window#waybar {
     padding: 0px 8px;
     border-radius: 12px;
     color: @text;
-    background-color: transparent;
-    opacity: 0.45;
+    background-color: @surface0;
     transition: all 0.2s ease;
 }
 
 #workspaces button.empty {
-    opacity: 0.2;
+    opacity: 0.5;
 }
 
 #workspaces button:hover {
