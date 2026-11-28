@@ -1,11 +1,11 @@
 /* Palette in ARCHITECTURE.md */
-@define-color crust    #06090f;
-@define-color base     #0d1626;
-@define-color surface0 #132239;
-@define-color overlay0 #3b5779;
-@define-color text     #d9f4fb;
-@define-color sapphire #6d9fd2;
-@define-color ice      #a6d6f5;
+@define-color crust    #15161e;
+@define-color base     #1a1b26;
+@define-color surface0 #292e42;
+@define-color overlay0 #414868;
+@define-color text     #c0caf5;
+@define-color sapphire #7aa2f7;
+@define-color ice      #89ddff;
 
 /*
  * Rounded islands floating over a transparent bar, inspired by
