@@ -24,7 +24,7 @@ link "$REPO_DIR"/git/.gitconfig ~/.gitconfig
 # copy the fonts
 mkdir -p ~/.local/share/fonts
 cp "$REPO_DIR"/fonts/otfs/*.otf ~/.local/share/fonts/
-fc-cache -fv
+fc-cache -f
 
 # starship configuration file
 link "$REPO_DIR"/starship/starship.toml ~/.config/starship.toml
