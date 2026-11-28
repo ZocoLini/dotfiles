@@ -31,7 +31,7 @@ sudo pacman -S --needed --noconfirm \
   networkmanager nm-connection-editor \
   udisks2 hyprpolkitagent \
   bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs \
-  base-devel cmake git \
+  base-devel cmake git github-cli \
   python python-pip pre-commit \
   curl wget less openssh perf cups rsync \
   firefox discord noto-fonts-emoji vlc vlc-plugins-all \

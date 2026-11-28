@@ -8,6 +8,10 @@
   attribution in commits, PRs, comments or files.
 - Never commit or push without my explicit permission, every time. Approval
   for one commit does not cover the next one.
+- Nothing leaves the local repo without my explicit permission, every time:
+  no push, pull requests, reviews, comments, issues, releases, labels, merges
+  or any other write to GitHub (`gh`, `gh api`, web) or another remote
+  service. Reading (`gh pr view`, `gh issue list`, ...) is fine.
 - Do not run `sudo` commands or install system packages without asking; give
   me the command and I will run it.
 
