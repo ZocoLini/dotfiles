@@ -1,18 +1,18 @@
 format = """
-[$git_branch$git_commit](#7aa2f7 bold) $directory$character
+[$git_branch$git_commit](#6B9BFA bold) $directory$character
 """
 
 add_newline = false
 
 [character]
-success_symbol = "[\\$](bold #7dcfff)"
-error_symbol = "[\\$](bold #f7768e)"
+success_symbol = "[\\$](bold #548AF7)"
+error_symbol = "[\\$](bold #DB5C5C)"
 
 [git_branch]
 format = "[ $branch/]($style)"
-style = "bold #7aa2f7"
+style = "bold #6B9BFA"
 
 [git_commit]
 format = "[$hash$tag]($style)"
 only_detached = false
-style = "bold #7aa2f7"
+style = "bold #6B9BFA"

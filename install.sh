@@ -69,9 +69,6 @@ gsettings set org.gnome.desktop.interface accent-color blue
 link "$REPO_DIR"/claude/settings.json ~/.claude/settings.json
 link "$REPO_DIR"/claude/CLAUDE.md ~/.claude/CLAUDE.md
 
-# zed theme (only the theme, settings.json is edited from zed itself)
-link "$REPO_DIR"/zed/themes/nightblue.json ~/.config/zed/themes/nightblue.json
-
 # cargo config
 link "$REPO_DIR"/cargo/config.toml ~/.cargo/config.toml
 
