@@ -29,7 +29,7 @@
     },
     "group/right": {
         "orientation": "horizontal",
-        "modules": ["network", "network#eth", "cpu", "memory", "tray#apps"]
+        "modules": ["network", "network#eth", "custom/cpu", "custom/memory", "tray#apps"]
     },
     // audio, Wi-Fi (nm-applet), Bluetooth (blueman) and notifications in their own island
     "group/system": {
@@ -84,15 +84,16 @@
         "interval": 1,
         "tooltip": false,
     },
-    "cpu": {
-        "format": "{usage}% ",
-        "interval": 1,
-        "tooltip": false
+    // usage with the top 5 processes in the tooltip
+    "custom/cpu": {
+        "exec": "~/.config/waybar/top.sh cpu",
+        "return-type": "json",
+        "interval": 2
     },
-    "memory": {
-        "format": "{}% ",
-        "interval": 1,
-        "tooltip": false
+    "custom/memory": {
+        "exec": "~/.config/waybar/top.sh mem",
+        "return-type": "json",
+        "interval": 2
     },
     "battery": {
         "states": {

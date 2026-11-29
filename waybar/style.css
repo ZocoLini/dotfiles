@@ -44,8 +44,8 @@ window#waybar {
 #window,
 #pulseaudio,
 #network,
-#cpu,
-#memory,
+#custom-cpu,
+#custom-memory,
 #tray,
 #custom-notifications {
     padding: 0px 8px;
