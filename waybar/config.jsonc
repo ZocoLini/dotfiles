@@ -114,14 +114,14 @@
         "interface": "wlp*",
         "family": "ipv4",
         "format-wifi": "{essid}: {ipaddr}/{cidr} ",
-        "format-disconnected": "Disconnected ",
+        "format-disconnected": "", // empty hides the module
         "tooltip": false
     },
     "network#eth": {
         "interface": "enp*",
         "max-length": 20,
         "format-ethernet": "{ipaddr}/{cidr} ",
-        "format-disconnected": "Disconnected ",
+        "format-disconnected": "", // empty hides the module
         "tooltip": false
     },
 }
