@@ -74,6 +74,9 @@ link "$REPO_DIR"/claude/CLAUDE.md ~/.claude/CLAUDE.md
 # cargo config
 link "$REPO_DIR"/cargo/config.toml ~/.cargo/config.toml
 
+# swayosd popup style
+link "$REPO_DIR"/swayosd/style.css ~/.config/swayosd/style.css
+
 # reload the running session so config changes apply
 if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   hyprctl reload
@@ -85,6 +88,8 @@ if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   pkill -x hyprlauncher; setsid -f hyprlauncher -d >/dev/null 2>&1
   pkill -x nm-applet; setsid -f nm-applet --indicator >/dev/null 2>&1
   pkill -x blueman-applet; setsid -f blueman-applet >/dev/null 2>&1
+  pkill -x hypridle; setsid -f hypridle >/dev/null 2>&1
+  pkill -x swayosd-server; setsid -f swayosd-server >/dev/null 2>&1
   dunstctl reload
   systemctl --user restart hyprpolkitagent
   # picks up newly installed portal backends (dark mode setting)

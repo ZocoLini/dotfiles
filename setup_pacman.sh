@@ -23,7 +23,7 @@ echo "$GPUS" | grep -qi intel && sudo pacman -S --needed --noconfirm vulkan-inte
 echo "$GPUS" | grep -qi nvidia && sudo pacman -S --needed --noconfirm nvidia-open nvidia-utils
 
 sudo pacman -S --needed --noconfirm \
-  hyprland hyprpaper hyprsunset xdg-desktop-portal-hyprland waybar \
+  hyprland hyprpaper hyprsunset hyprlock hypridle swayosd xdg-desktop-portal-hyprland waybar \
   kitty zsh dolphin hyprlauncher zed \
   btop starship fzf eza bat zoxide ripgrep fd zsh-autosuggestions zsh-syntax-highlighting dunst sound-theme-freedesktop ttf-jetbrains-mono \
   grim slurp wl-clipboard \

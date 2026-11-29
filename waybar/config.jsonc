@@ -28,7 +28,7 @@
     },
     "group/right": {
         "orientation": "horizontal",
-        "modules": ["network", "network#eth", "cpu", "memory", "tray", "custom/notifications"]
+        "modules": ["pulseaudio", "network", "network#eth", "cpu", "memory", "tray", "custom/notifications"]
     },
     // Modules configuration
     // dunst: notifications in history, click toggles do not disturb, right click shows the last one, middle click clears them
@@ -53,6 +53,17 @@
             "enable": true,
             "icon-size": 12
         }
+    },
+    // volume of the default output: scroll changes it, click mutes, right click opens pavucontrol
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-muted": "\uf6a9",
+        "format-icons": ["\uf026", "\uf027", "\uf028"],
+        "scroll-step": 5,
+        "max-volume": 100,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-click-right": "pavucontrol",
+        "tooltip": false
     },
     "clock": {
         "timezone": "America/Los_Angeles",
