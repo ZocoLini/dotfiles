@@ -47,19 +47,11 @@
         "disable-scroll": true,
         "all-outputs": true,
         "warp-on-scroll": false,
-        // Font Awesome 7 icon for each window in the workspace, in its brand color
+        // app icon for each window in the workspace, from the icon theme (Papirus-Dark)
         "format": "{windows}",
-        "window-rewrite-default": "\uf2d0",
-        "window-rewrite-separator": " ",
-        "window-rewrite": {
-            "class<firefox>": "<span color='#FF7139'>\uf269</span>",
-            "class<kitty>": "<span color='#73BD79'>\uf120</span>",
-            "class<dev.zed.Zed>": "<span color='#6B9BFA'>\uf121</span>",
-            "class<steam>": "<span color='#66C0F4'>\uf1b6</span>",
-            "class<slack>": "<span color='#ECB22E'>\uf198</span>",
-            "class<discord>": "<span color='#5865F2'>\uf392</span>",
-            "class<vlc>": "<span color='#FF8800'>\uf04b</span>",
-            "class<org.kde.dolphin>": "<span color='#3DAEE9'>\uf07b</span>"
+        "workspace-taskbar": {
+            "enable": true,
+            "icon-size": 12
         }
     },
     "clock": {

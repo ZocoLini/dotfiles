@@ -76,10 +76,10 @@ How to use it:
 - Text on an accent background (sapphire, ice) is crust.
 - Greys for surfaces, blue only for accents. Urgent alerts use ice and a
   raised surface instead of red.
-- App icons keep their own colors (waybar workspaces use each app's brand
-  color), so the UI is not monochrome. The icon theme is Papirus-Dark for
-  GTK, Qt/KDE, dunst and hyprlauncher (it also covers the nm-applet tray
-  icons, which Adwaita lacks).
+- App icons keep their own colors, so the UI is not monochrome. The icon
+  theme is Papirus-Dark for GTK, Qt/KDE, dunst, hyprlauncher and the waybar
+  workspaces and tray (it also covers the nm-applet icons, which Adwaita
+  lacks).
 - Apps are dark by default: GTK through `gsettings` (`prefer-dark`,
   `adw-gtk3-dark`, read via `xdg-desktop-portal-gtk`, see the
   [Arch Wiki](https://wiki.archlinux.org/title/Dark_mode_switching)) with the
