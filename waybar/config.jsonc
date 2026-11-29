@@ -20,16 +20,20 @@
         "clock"
     ],
     "modules-right": [
-        "group/right",
+        // network and app tray are islands on their own (not groups) so they vanish when empty
+        "network",
+        "network#eth",
+        "group/resources",
+        "tray#apps",
         "group/system"
     ],
     "group/left": {
         "orientation": "horizontal",
         "modules": ["hyprland/workspaces", "hyprland/window"]
     },
-    "group/right": {
+    "group/resources": {
         "orientation": "horizontal",
-        "modules": ["network", "network#eth", "custom/cpu", "custom/memory", "tray#apps"]
+        "modules": ["custom/cpu", "custom/memory"]
     },
     // audio, Wi-Fi (nm-applet), Bluetooth (blueman) and notifications in their own island
     "group/system": {
