@@ -34,7 +34,7 @@ setup_pacman.sh   packages, services and system tools
   - Tools not in the official repos or installed with their official installer
     (rustup, yay, Claude Code), always guarded with `command -v` so they stay
     idempotent.
-  - AUR packages (e.g. `flutter-bin`), installed with `yay -S --needed`.
+  - AUR packages, installed with `yay -S --needed`.
 
 ### 3. Colors: dark grey with blue accents, dark by default
 

@@ -82,9 +82,6 @@ sudo usermod -aG docker $USER
   fi
 )
 
-# Flutter SDK (includes dart) from the AUR, needed by the Dart/Flutter Claude plugins
-yay -S --needed --noconfirm --answerdiff None --answerclean None flutter-bin
-
 # Install Claude Code (native installer, lands in ~/.local/bin)
 (
   if ! command -v claude >/dev/null 2>&1; then
