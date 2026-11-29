@@ -82,6 +82,9 @@ sudo usermod -aG docker $USER
   fi
 )
 
+# AUR packages
+yay -S --needed --noconfirm mailspring-bin
+
 # Install Claude Code (native installer, lands in ~/.local/bin)
 (
   if ! command -v claude >/dev/null 2>&1; then
