@@ -101,3 +101,6 @@ ForegroundVisited=167,113,191
 # Without this, KF6 apps outside Plasma fall back to BreezeLight
 [UiSettings]
 ColorScheme=NightBlue
+
+[Icons]
+Theme=Papirus-Dark

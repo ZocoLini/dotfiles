@@ -64,6 +64,8 @@ gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-dark
 link "$REPO_DIR"/gtk/gtk.css ~/.config/gtk-3.0/gtk.css
 link "$REPO_DIR"/gtk/gtk.css ~/.config/gtk-4.0/gtk.css
 gsettings set org.gnome.desktop.interface accent-color blue
+# Papirus has the tray icons nm-applet uses, Adwaita does not
+gsettings set org.gnome.desktop.interface icon-theme Papirus-Dark
 
 # claude code settings (only these files, ~/.claude also holds sessions/credentials)
 link "$REPO_DIR"/claude/settings.json ~/.claude/settings.json
@@ -81,6 +83,8 @@ if [ -n "$HYPRLAND_INSTANCE_SIGNATURE" ]; then
   # wait for the old one to release the color filter before starting again
   pkill -x hyprsunset; pidwait -x hyprsunset; setsid -f hyprsunset >/dev/null 2>&1
   pkill -x hyprlauncher; setsid -f hyprlauncher -d >/dev/null 2>&1
+  pkill -x nm-applet; setsid -f nm-applet --indicator >/dev/null 2>&1
+  pkill -x blueman-applet; setsid -f blueman-applet >/dev/null 2>&1
   dunstctl reload
   systemctl --user restart hyprpolkitagent
   # picks up newly installed portal backends (dark mode setting)

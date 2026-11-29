@@ -28,7 +28,7 @@ sudo pacman -S --needed --noconfirm \
   btop starship dunst sound-theme-freedesktop ttf-jetbrains-mono \
   grim slurp wl-clipboard \
   wireplumber playerctl brightnessctl \
-  networkmanager nm-connection-editor wireless-regdb iw \
+  networkmanager nm-connection-editor network-manager-applet papirus-icon-theme wireless-regdb iw \
   udisks2 hyprpolkitagent \
   bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs \
   base-devel cmake git github-cli \

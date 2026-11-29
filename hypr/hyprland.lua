@@ -36,6 +36,10 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("~/.config/hypr/wallpaper.sh")
     hl.exec_cmd("hyprsunset")
     hl.exec_cmd("hyprlauncher -d")
+    -- Wi-Fi menu in the waybar tray (SNI needs --indicator)
+    hl.exec_cmd("nm-applet --indicator")
+    -- Bluetooth menu in the waybar tray
+    hl.exec_cmd("blueman-applet")
     -- Password prompts for mounting disks (Dolphin) and other privileged actions
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
