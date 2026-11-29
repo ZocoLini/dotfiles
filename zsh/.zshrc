@@ -29,6 +29,9 @@ eval "$(starship init zsh)"
 # aliases
 source ~/.zalias
 
+# z <part of a path> jumps to a folder you visited before
+eval "$(zoxide init zsh)"
+
 # fuzzy history (Ctrl+R) and file search (Ctrl+T)
 source <(fzf --zsh)
 # grey suggestions from history, accept with Right

@@ -7,3 +7,10 @@ alias mixer='alsamixer'
 # Git special aliases
 alias g='git'
 
+
+# Modern replacements
+alias ls='eza --group-directories-first'
+alias ll='eza -l --git --group-directories-first'
+alias la='eza -la --git --group-directories-first'
+alias tree='eza --tree'
+alias cat='bat --paging=never'
