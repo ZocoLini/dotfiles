@@ -56,6 +56,8 @@ link "$REPO_DIR"/qt6ct ~/.config/qt6ct
 
 # KDE apps: without kdeglobals KF6 falls back to BreezeLight, both are needed
 link "$REPO_DIR"/kde/kdeglobals ~/.config/kdeglobals
+# Dolphin view defaults shared by every folder (show hidden files)
+link "$REPO_DIR"/kde/dolphin-view.directory ~/.local/share/dolphin/view_properties/global/.directory
 
 # dark theme for GTK apps (read through xdg-desktop-portal-gtk), adw-gtk3 makes
 # GTK 3 apps look like libadwaita and both read the palette from gtk.css
