@@ -68,6 +68,9 @@ link "$REPO_DIR"/gtk/gtk.css ~/.config/gtk-4.0/gtk.css
 gsettings set org.gnome.desktop.interface accent-color blue
 # Papirus has the tray icons nm-applet uses, Adwaita does not
 gsettings set org.gnome.desktop.interface icon-theme Papirus-Dark
+# file chooser shows hidden files, like Dolphin
+gsettings set org.gtk.Settings.FileChooser show-hidden true
+gsettings set org.gtk.gtk4.Settings.FileChooser show-hidden true
 
 # claude code settings (only these files, ~/.claude also holds sessions/credentials)
 link "$REPO_DIR"/claude/settings.json ~/.claude/settings.json
