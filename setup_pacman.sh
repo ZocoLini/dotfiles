@@ -30,7 +30,7 @@ sudo pacman -S --needed --noconfirm \
   wireplumber playerctl brightnessctl \
   networkmanager nm-connection-editor network-manager-applet papirus-icon-theme wireless-regdb iw \
   udisks2 hyprpolkitagent \
-  bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs pika-backup podman-desktop \
+  bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs pika-backup podman-desktop kwallet-pam kwalletmanager \
   base-devel cmake git github-cli \
   python python-pip pre-commit \
   curl wget less openssh perf cups rsync \

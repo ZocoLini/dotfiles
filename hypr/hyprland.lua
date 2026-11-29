@@ -45,6 +45,8 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("swayosd-server")
     -- Password prompts for mounting disks (Dolphin) and other privileged actions
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
+    -- Unlock KWallet with the login password (kwallet-pam, LightDM already loads pam_kwallet5)
+    hl.exec_cmd("/usr/lib/pam_kwallet_init")
 end)
 
 
@@ -327,7 +329,7 @@ hl.window_rule({
 hl.window_rule({
     -- Settings apps opened from settings.sh float like the launcher
     name  = "float-settings",
-    match = { class = "(nm-connection-editor|blueman-manager|org.pulseaudio.pavucontrol|org.kde.filelight|org.kde.partitionmanager|org.gnome.World.PikaBackup|podman-desktop)" },
+    match = { class = "(nm-connection-editor|blueman-manager|org.pulseaudio.pavucontrol|org.kde.filelight|org.kde.partitionmanager|org.gnome.World.PikaBackup|podman-desktop|org.kde.kwalletmanager)" },
 
     float  = true,
     center = true,
