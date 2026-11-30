@@ -48,6 +48,8 @@ window#waybar {
 #network,
 #custom-cpu,
 #custom-memory,
+#custom-vpn,
+#image,
 #tray,
 #custom-notifications {
     padding: 0px 8px;
@@ -96,4 +98,9 @@ window#waybar {
     opacity: 1;
     color: @crust;
     background-color: @ice;
+}
+
+/* the tunnel name sits next to the WireGuard logo like text and icon in other modules */
+#custom-vpn {
+    padding-right: 0px;
 }

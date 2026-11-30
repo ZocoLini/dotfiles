@@ -35,10 +35,10 @@
         "orientation": "horizontal",
         "modules": ["custom/cpu", "custom/memory"]
     },
-    // audio, Wi-Fi (nm-applet), Bluetooth (blueman) and notifications in their own island
+    // audio, VPN, Wi-Fi (nm-applet), Bluetooth (blueman) and notifications in their own island
     "group/system": {
         "orientation": "horizontal",
-        "modules": ["pulseaudio", "tray#system", "custom/notifications"]
+        "modules": ["pulseaudio", "custom/vpn", "image#vpn", "tray#system", "custom/notifications"]
     },
     // Modules configuration
     // dunst: notifications in history, click toggles do not disturb, right click shows the last one, middle click clears them
@@ -48,6 +48,22 @@
         "on-click": "dunstctl set-paused toggle",
         "on-click-right": "dunstctl history-pop",
         "on-click-middle": "dunstctl close-all; dunstctl history-clear",
+        "tooltip": false
+    },
+    // active WireGuard tunnels (hidden when none): click picks one to connect or disconnect
+    "custom/vpn": {
+        "exec": "~/.config/waybar/vpn.sh",
+        "return-type": "json",
+        "interval": 2,
+        "on-click": "~/.config/waybar/vpn.sh menu",
+        "tooltip": false
+    },
+    // WireGuard logo (simple-icons, CC0, filled with the text color), no font has it
+    "image#vpn": {
+        "exec": "echo ~/.config/waybar/wireguard.svg",
+        "interval": 3600,
+        "size": 14,
+        "on-click": "~/.config/waybar/vpn.sh menu",
         "tooltip": false
     },
     // tray items are split by their StatusNotifierItem category: nm-applet is
