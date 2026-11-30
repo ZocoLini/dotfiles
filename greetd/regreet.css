@@ -1,0 +1,14 @@
+/* Same palette as the desktop (gtk.css is installed next to this file) */
+@import url("file:///etc/greetd/gtk.css");
+
+/* Login card, like the waybar islands */
+frame {
+    background-color: alpha(@view_bg_color, 0.85);
+    border: 1px solid #393B40;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+entry, combobox button, dropdown button {
+    border-radius: 8px;
+}

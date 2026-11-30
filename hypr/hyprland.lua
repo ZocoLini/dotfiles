@@ -45,7 +45,7 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("swayosd-server")
     -- Password prompts for mounting disks (Dolphin) and other privileged actions
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
-    -- Unlock KWallet with the login password (kwallet-pam, LightDM already loads pam_kwallet5)
+    -- Unlock KWallet with the login password (kwallet-pam, greetd/pam loads pam_kwallet5)
     hl.exec_cmd("/usr/lib/pam_kwallet_init")
 end)
 

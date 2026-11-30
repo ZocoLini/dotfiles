@@ -1,0 +1,7 @@
+[terminal]
+vt = 1
+
+# ReGreet runs inside a minimal Hyprland (hyprland.lua) as the greeter user
+[default_session]
+command = "dbus-run-session start-hyprland -- -c /etc/greetd/hyprland.lua"
+user = "greeter"

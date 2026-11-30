@@ -35,13 +35,19 @@ sudo pacman -S --needed --noconfirm \
   python python-pip pre-commit \
   curl wget less openssh perf cups rsync \
   firefox discord noto-fonts-emoji vlc vlc-plugins-all \
-  lightdm lightdm-gtk-greeter \
+  greetd greetd-regreet \
   pipewire-pulse alsa-utils \
   xdg-desktop-portal-gtk adw-gtk-theme qt6ct \
   docker docker-buildx docker-compose
 
 # Firefox policy: force-install Dark Reader so every website is dark
 sudo install -Dm644 "$REPO_DIR"/firefox/policies.json /etc/firefox/policies/policies.json
+
+# Login screen: greetd + ReGreet inside a minimal Hyprland on the main monitor
+sudo install -Dm644 -t /etc/greetd "$REPO_DIR"/greetd/{config.toml,hyprland.lua,regreet.toml,regreet.css}
+sudo install -Dm644 "$REPO_DIR"/gtk/gtk.css /etc/greetd/gtk.css
+sudo install -Dm644 "$REPO_DIR"/hypr/wallpapers/frieren.png /etc/greetd/background.png
+sudo install -Dm644 "$REPO_DIR"/greetd/pam /etc/pam.d/greetd
 
 # Generate the en_US.UTF-8 locale used by LANG (waybar clock needs it)
 sudo sed -i 's/^#\(en_US.UTF-8 UTF-8\)/\1/' /etc/locale.gen
@@ -55,7 +61,7 @@ sudo timedatectl set-ntp true
 # cannot join 5 GHz networks on channels like 157 (stuck on 2.4 GHz, shared with Bluetooth)
 sudo sed -i 's/^#WIRELESS_REGDOM="US"/WIRELESS_REGDOM="US"/' /etc/conf.d/wireless-regdom
 
-sudo systemctl enable lightdm.service
+sudo systemctl enable greetd.service
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now bluetooth.service
 sudo systemctl enable --now cups.service
