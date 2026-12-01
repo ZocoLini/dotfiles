@@ -1,0 +1,2 @@
+# ASM4242 USB4 upstream port fails D3cold->D0 and takes amdgpu interrupts down with it
+ACTION=="add", SUBSYSTEM=="pci", ATTR{vendor}=="0x1b21", ATTR{device}=="0x2421", ATTR{d3cold_allowed}="0", ATTR{power/control}="on"

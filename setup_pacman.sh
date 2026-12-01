@@ -49,6 +49,10 @@ sudo install -Dm644 "$REPO_DIR"/gtk/gtk.css /etc/greetd/gtk.css
 sudo install -Dm644 "$REPO_DIR"/hypr/wallpapers/frieren.png /etc/greetd/background.png
 sudo install -Dm644 "$REPO_DIR"/greetd/pam /etc/pam.d/greetd
 
+# Keep the ASM4242 USB4 controller out of D3cold (it hangs the GPU when waking up) 
+# Bug seen on my machine (Arch), motherboard: Gigabyte X870E AORUS ELITE X3D ICE, GPU: RX 9060 XT
+sudo install -Dm644 -t /etc/udev/rules.d "$REPO_DIR"/udev/80-asm4242-no-d3cold.rules
+
 # Generate the en_US.UTF-8 locale used by LANG (waybar clock needs it)
 sudo sed -i 's/^#\(en_US.UTF-8 UTF-8\)/\1/' /etc/locale.gen
 sudo locale-gen
