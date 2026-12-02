@@ -31,9 +31,9 @@ sudo pacman -S --needed --noconfirm \
   networkmanager nm-connection-editor network-manager-applet papirus-icon-theme wireless-regdb iw \
   udisks2 hyprpolkitagent \
   bluez bluez-utils blueman pavucontrol filelight partitionmanager ntfsprogs pika-backup podman-desktop kwallet-pam kwalletmanager \
-  base-devel cmake git github-cli \
+  base-devel cmake clang git github-cli just \
   python python-pip pre-commit \
-  curl wget less openssh perf cups rsync \
+  curl wget less openssh perf time strace ltrace valgrind hyperfine cups rsync \
   firefox discord noto-fonts-emoji vlc vlc-plugins-all \
   greetd greetd-regreet \
   pipewire-pulse alsa-utils \
