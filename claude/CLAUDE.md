@@ -14,6 +14,7 @@
   service. Reading (`gh pr view`, `gh issue list`, ...) is fine.
 - Do not run `sudo` commands or install system packages without asking; give
   me the command and I will run it.
+- Delete anything you create in `/tmp` once it is no longer needed.
 
 # Handling reviews on my pull requests
 
