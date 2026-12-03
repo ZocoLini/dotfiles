@@ -15,6 +15,20 @@
 - Do not run `sudo` commands or install system packages without asking; give
   me the command and I will run it.
 
+# Handling reviews on my pull requests
+
+- Go one pull request at a time. Merge the base branch first if it is behind
+  or conflicting.
+- Ask me about each unresolved thread one at a time, with options: explain
+  the case in plain words and mark your recommendation. Threads raising the
+  same issue go in one question.
+- Check whether we already answered a thread before, and say so.
+- Each fix is its own commit with a regression test that fails without it.
+  Show me the change before committing.
+- Once I approve: commit, push, reply in short English sentences citing the
+  commit or the pull request that fixes it, and resolve the thread. No
+  `@mentions`.
+
 # Environment
 
 - Arch Linux with Hyprland (Lua config), kitty, zsh and Zed as editor.
