@@ -1,5 +1,3 @@
-# KDE color scheme (used by Dolphin and other KDE apps), palette in ARCHITECTURE.md
-
 [Colors:Button]
 BackgroundAlternate=67,69,74
 BackgroundNormal=57,59,64
@@ -98,9 +96,25 @@ ForegroundNormal=223,225,229
 ForegroundPositive=115,189,121
 ForegroundVisited=167,113,191
 
-# Without this, KF6 apps outside Plasma fall back to BreezeLight
-[UiSettings]
-ColorScheme=NightBlue
-
 [Icons]
 Theme=Papirus-Dark
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=true
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Preview=false
+Show Speedbar=true
+Show hidden files=false
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=187
+View Style=DetailTree
+
+[UiSettings]
+ColorScheme=NightBlue
