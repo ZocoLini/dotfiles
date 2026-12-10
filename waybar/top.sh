@@ -8,7 +8,8 @@ top -bn2 -d1 -w 200 -o "$([ "$1" = cpu ] && echo %CPU || echo %MEM)" | awk -v mo
     n < 2 { next }
     /^%Cpu/ { for (i = 1; i <= NF; i++) if ($i ~ /^id,?$/) cpu = 100 - $(i - 1) }
     /^MiB Mem/ { total = $4 }
-    /^MiB Swap/ { avail = $9 }
+    # procps puts "avail" on the Mem line or the Swap line depending on version
+    /^MiB (Mem|Swap)/ { for (i = 2; i <= NF; i++) if ($i ~ /^avail/) avail = $(i - 1) }
     /^ *PID/ { list = 1; next }
     list && shown < 5 {
         cmd = $12; for (i = 13; i <= NF; i++) cmd = cmd " " $i
