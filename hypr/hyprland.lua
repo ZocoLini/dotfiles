@@ -9,9 +9,11 @@
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
     output   = "",
-    mode     = "preferred",
+    mode     = "highrr",
     position = "auto",
     scale    = 1,
+    vrr      = 2,  -- FreeSync (48-200 Hz) only in fullscreen: always on makes the Sceptre P30 brightness flicker
+    bitdepth = 10, -- the panel takes 10-bit color, less banding in gradients
 })
 
 
