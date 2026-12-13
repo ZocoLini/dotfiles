@@ -73,6 +73,13 @@ sudo systemctl enable --now cups.service
 sudo systemctl enable --now coolercontrold.service
 
 # Docker
+# daemon.json caps the build cache at 10GB (unused for 30 days or over the cap
+# is pruned) and container logs at 3 x 10MB. Restart only when it changed,
+# since restarting stops the running containers
+if ! cmp -s "$REPO_DIR"/docker/daemon.json /etc/docker/daemon.json; then
+  sudo install -Dm644 "$REPO_DIR"/docker/daemon.json /etc/docker/daemon.json
+  sudo systemctl try-restart docker.service
+fi
 sudo systemctl enable docker.service
 sudo systemctl start docker.service
 sudo usermod -aG docker $USER
