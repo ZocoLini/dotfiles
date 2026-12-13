@@ -38,7 +38,8 @@ sudo pacman -S --needed --noconfirm \
   greetd greetd-regreet \
   pipewire-pulse alsa-utils \
   xdg-desktop-portal-gtk adw-gtk-theme qt6ct \
-  docker docker-buildx docker-compose
+  docker docker-buildx docker-compose \
+  openrgb coolercontrol
 
 # Firefox policy: force-install Dark Reader so every website is dark
 sudo install -Dm644 "$REPO_DIR"/firefox/policies.json /etc/firefox/policies/policies.json
@@ -69,6 +70,7 @@ sudo systemctl enable greetd.service
 sudo systemctl enable --now NetworkManager.service
 sudo systemctl enable --now bluetooth.service
 sudo systemctl enable --now cups.service
+sudo systemctl enable --now coolercontrold.service
 
 # Docker
 sudo systemctl enable docker.service
